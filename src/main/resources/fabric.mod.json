@@ -1,0 +1,25 @@
+{
+	"schemaVersion": 1,
+	"id": "guessthebuildsolver",
+	"version": "${version}",
+	"name": "Guess the Build Solver",
+	"description": "A Fabric mod that helps guess the theme in Hypixel's Guess the Build.",
+	"authors": [
+		"slavyano4kaa"
+	],
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"guessthebuildsolver.GuessTheBuildClient"
+		]
+	},
+	"mixins": [
+		"guessthebuildsolver.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.16.0",
+		"minecraft": "~1.21.11",
+		"java": ">=21"
+	}
+}
