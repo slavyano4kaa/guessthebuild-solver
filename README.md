@@ -6,7 +6,7 @@ A lightweight client-side Fabric mod for Minecraft 1.21.11 that helps you solve 
 - **Auto-Detection**: Intercepts ActionBar hints (e.g. `Theme: S_____e` or `Тема: С_______`) and automatically searches for matching words in the built-in database.
 - **Bilingual Support**: Supports both **English** and **Russian** languages. It automatically detects the language based on the ActionBar text and uses the corresponding dictionary (`words.txt` or `words_ru.txt`).
 - **Anti-Spam**: Displays results in the chat only when the hint actually changes, preventing chat flooding.
-- **Clean UI**: Outputs matching options in highly visible and contrast colors (`purple`, `pink`, and `gold`) that stand out from the standard chat messages.
+- **Clean UI**: Outputs matching options in clean and aesthetic colors: blue prefix (`[GuessTheBuild Solver]`), white text (`Possible options:`), light-blue/aqua word list, and a gray inaccuracy disclaimer.
 
 ## How to Compile
 You can compile this mod manually from the source code:
